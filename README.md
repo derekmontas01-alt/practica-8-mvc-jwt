@@ -1,22 +1,17 @@
-# Práctica 6 - API REST de productos
+# Práctica 8 - Arquitectura MVC y autenticación con JWT
+
+API REST de productos desarrollada con Node.js, Express, MongoDB (Mongoose), `bcryptjs` y `jsonwebtoken`, organizada bajo el patrón MVC con rutas protegidas mediante JWT.
+
+## Estructura del proyecto
+
+- `app.js`: configuración de Express, conexión a MongoDB y montaje de rutas.
+- `models/`: esquemas `Producto.js` y `Usuario.js`.
+- `controllers/`: lógica de negocio (`productoController.js` y `authController.js`).
+- `routes/`: definición de endpoints (`productoRoutes.js` y `authRoutes.js`).
+- `middlewares/`: validación de tokens JWT (`auth.js`).
 
 ## Cómo ejecutar
 
-```bash
-npm install
-npm start
-```
-
-El servidor corre en http://localhost:3000
-
-## Endpoints
-
-| Método | Ruta              | Estado        |
-|--------|-------------------|---------------|
-| GET    | /productos        | Implementado  |
-| GET    | /productos/:id    | Implementado  |
-| POST   | /productos        | **Por completar** |
-| PUT    | /productos/:id    | **Por completar** |
-| DELETE | /productos/:id    | **Por completar** |
-
-Lee el documento de la práctica para ver los requisitos de cada método.
+1. Instalar dependencias:
+   ```bash
+   npm install
